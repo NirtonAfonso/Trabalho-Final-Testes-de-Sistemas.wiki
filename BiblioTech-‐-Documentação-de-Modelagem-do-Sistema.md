@@ -11,20 +11,21 @@
 
 ## 📋 Sumário
 
-1. [Descrição do Projeto](#descrição-do-projeto)
-2. [Objetivos](#objetivos)
-3. [Escopo](#escopo)
-4. [Tecnologias Utilizadas](#tecnologias-utilizadas)
-5. [Arquitetura do Sistema](#arquitetura-do-sistema)
-6. [Modelo de Dados](#modelo-de-dados)
-7. [Regras de Negócio](#regras-de-negócio)
-8. [Requisitos Funcionais](#requisitos-funcionais)
-9. [Requisitos Não-Funcionais](#requisitos-não-funcionais)
-10. [Casos de Uso](#casos-de-uso)
-11. [Fluxos do Sistema](#fluxos-do-sistema)
-12. [Matriz de Rastreabilidade](#matriz-de-rastreabilidade)
-13. [Configuração e Execução](#configuração-e-execução)
-14. [Glossário](#glossário)
+1. [Descrição do Projeto](#1-descrição-do-projeto)
+2. [Objetivos](#2-objetivos)
+3. [Escopo](#3-escopo)
+4. [Tecnologias Utilizadas](#4-tecnologias-utilizadas)
+5. [Arquitetura do Sistema](#5-arquitetura-do-sistema)
+6. [Modelo de Dados](#6-modelo-de-dados)
+7. [Regras de Negócio](#7-regras-de-negócio)
+8. [Requisitos Funcionais](#8-requisitos-funcionais)
+9. [Requisitos Não-Funcionais](#9-requisitos-não-funcionais)
+10. [Casos de Uso](#10-casos-de-uso)
+11. [Fluxos do Sistema](#11-fluxos-do-sistema)
+12. [Matriz de Rastreabilidade](#12-matriz-de-rastreabilidade)
+13. [Configuração e Execução](#13-configuração-e-execução)
+14. [Glossário](#14-glossário)
+15. [Referências](#15-referências)
 
 ---
 
