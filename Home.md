@@ -12,7 +12,7 @@ O **BiblioTech** é uma aplicação web completa desenvolvida em **Spring Boot**
 
 ## 📖 Documentação Disponível
 
-### 1. 📋 [BiblioTech - Documentação de Modelagem do Sistema](BiblioTech-–-Documentação-de-Modelagem-do-Sistema)
+### 1. 📋 [BiblioTech - Documentação de Modelagem do Sistema](https://github.com/NirtonAfonso/Trabalho-Final-Testes-de-Sistemas/wiki/BiblioTech-‐-Documentação-de-Modelagem-do-Sistema)
 
 Documentação técnica completa do projeto contendo:
 
@@ -29,7 +29,7 @@ Documentação técnica completa do projeto contendo:
 
 ---
 
-### 2. 🛠️ [Orientações Adicionais - Guia Prático Completo](Orientações-Adicionais)
+### 2. 🛠️ [Orientações Adicionais - Guia Prático Completo](https://github.com/NirtonAfonso/Trabalho-Final-Testes-de-Sistemas/wiki/Orientações-Adicionais)
 
 Guia passo a passo detalhado com tutoriais práticos contendo:
 
@@ -43,7 +43,7 @@ Guia passo a passo detalhado com tutoriais práticos contendo:
 
 ---
 
-### 3. 📊 [Como Gerar Relatório com Maven](Como-Gerar-Relatório-com-Maven)
+### 3. 📊 [Como Gerar Relatório com Maven](https://github.com/NirtonAfonso/Trabalho-Final-Testes-de-Sistemas/wiki/Geração-de-Relatório-com-Maven-Surefire)
 
 Instruções específicas para gerar e visualizar relatórios dos testes:
 
