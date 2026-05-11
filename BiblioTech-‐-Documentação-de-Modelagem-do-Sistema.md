@@ -3,7 +3,7 @@
 ## Sistema de Gerenciamento de Biblioteca
 
 **Versão:** 1.0.0  
-**Data:** Maio 2025  
+**Data:** Maio 2026  
 **Desenvolvido por:** BiblioTech Team  
 **Propósito:** Trabalho Final - Testes de Sistemas
 
